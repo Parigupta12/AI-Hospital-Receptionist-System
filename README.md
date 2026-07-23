@@ -348,6 +348,8 @@ MIT License.
 # 👨‍💻 Contributors
 
 ### Pari Gupta
+B.Tech CSE (AI & ML)  
+Vivekananda Global University, Jaipur
 
 GitHub: https://github.com/Parigupta12
 
