@@ -347,6 +347,14 @@ MIT License.
 
 # 👨‍💻 Contributors
 
+### Pari Gupta
+
+GitHub: https://github.com/Parigupta12
+
+LinkedIn: https://www.linkedin.com/in/pari-gupta-30494b366
+
+  ---
+
 ### Aman Raj
 B.Tech CSE (AI & ML)  
 Vivekananda Global University, Jaipur
@@ -357,20 +365,6 @@ LinkedIn: https://www.linkedin.com/in/aman-raj-10102006q
 
 ---
 
-### Pari Gupta
 
-Project Collaborator
-
-Contributions:
-- Lean Canvas
-- Concept Note
-- Project Presentation
-- Documentation Support
-
-GitHub: https://github.com/Parigupta12
-
-LinkedIn: https://www.linkedin.com/in/pari-gupta-30494b366
-
-  ---
 
 ## ⭐ If you found this project interesting, consider giving it a star!
