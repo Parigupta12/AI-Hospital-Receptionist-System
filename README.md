@@ -329,8 +329,8 @@ Special thanks to IBM SkillsBuild and CSRBOX for providing the learning resource
 
 This project was developed collaboratively by:
 
-- **Aman Raj** – Frontend development, backend integration, application logic, UI/UX improvements, testing, documentation, and project refinement.
-- **Pari Gupta** – Lean Canvas preparation, concept note, presentation development, documentation support, and overall project collaboration.
+- **Pari Gupta** – Lean Canvas preparation, concept note, presentation development, UI/UX improvements, testing, documentation support, and overall project collaboration.
+- **Aman Raj** – Frontend development, backend integration, application logic, documentation, and project refinement.
 
 The project reflects our learning journey throughout the internship and serves as the foundation for more advanced AI-powered healthcare solutions in the future.
 
